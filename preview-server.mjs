@@ -1,0 +1,1 @@
+import{createServer}from'node:http';import{readFile}from'node:fs/promises';createServer(async(_,r)=>{try{r.writeHead(200,{'content-type':'text/html'});r.end(await readFile('static/index.html'))}catch{r.writeHead(404).end()}}).listen(3200,()=>console.log('Preview http://localhost:3200'));

@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+openai>=1.50
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+pypdf>=5.0
+qdrant-client>=1.12
+langfuse>=2.50
+ragas>=0.2
+pytest>=8.0
